@@ -1,0 +1,1 @@
+Your code (your_code.py) can be in it's seperate package and run totally independent of APEER if you use the following structure for __main__.
