@@ -41,7 +41,9 @@ You will find two python files `appear_main.py` and `tint_image.py`. `tint_image
 ```
 
 The module takes four inputs, one image file and three integer values named `red`, `green` and `blue`. The module outputs one file named `tinted_image`. The names of input and outputs specified in module_specification file are very important, since these are the keys through which we will access inputs and outputs inside our code. To see this in action, open `apeer_main.py`. You will find
+
 `inputs = adk.get_inputs()`
+
 `get_inputs()` method returns a dictionary containing a the key and value pair for your module inputs. For example, `inputs` can be `{"input_image": "\input\image.jpg", "red": 0.3, "blue": 0.4, "green": 1}`. The inputs are passed your code using
 `outputs = tint_image.run(inputs['input_image'], inputs['red'], inputs['green'], inputs['blue'])`
 
