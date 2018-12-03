@@ -45,6 +45,7 @@ The module takes four inputs, one image file and three integer values named `red
 `inputs = adk.get_inputs()`
 
 `get_inputs()` method returns a dictionary containing a the key and value pair for your module inputs. For example, `inputs` can be `{"input_image": "\input\image.jpg", "red": 0.3, "blue": 0.4, "green": 1}`. The inputs are passed your code using
+
 `outputs = tint_image.run(inputs['input_image'], inputs['red'], inputs['green'], inputs['blue'])`
 
 #Step 3 - Writing Outputs:
