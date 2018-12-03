@@ -48,4 +48,4 @@ The module takes four inputs, one image file and three integer values named `red
 
 `outputs = tint_image.run(inputs['input_image'], inputs['red'], inputs['green'], inputs['blue'])`
 
-#Step 3 - Writing Outputs:
+##Step 3 - Writing Outputs:
