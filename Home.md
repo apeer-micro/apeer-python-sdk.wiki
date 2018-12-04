@@ -6,7 +6,7 @@ Lets go through the steps you are required to get your python code on APEER.
 Create a new python module on apeer.com. Now clone the git repository of your newly created module. You will find the git url in the section `Module Code` in the the detail page of your newly created module
 
 ## Step 2 - Getting Inputs:
-You will find two python files `appear_main.py` and `tint_image.py`. `tint_image.py` contains the users algorithm and `apeer_main.py` is the entry point for module. This file gets the input and writes the output. You will also find `module_specification.json` which contains the specification of your module. It has two parts `spec` and `ui`. The spec part is again divided in two parts `inputs` and `outputs`
+You will find two python files `appear_main.py` and `tint_image.py`. `tint_image.py` is the file where your algorithm would go and `apeer_main.py` is the entry point for module on apeer. This file gets the input and writes the output. You will also find a file named `module_specification.json` which contains the specification of your module. It has two parts `spec` and `ui`. The spec part is again divided in two parts `inputs` and `outputs`
 ```
 "spec": {
     "inputs": {
